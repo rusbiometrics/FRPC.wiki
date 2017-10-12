@@ -1,4 +1,4 @@
-1. Устанавливаем [MS Visual Studio Community 2015](https://imagine.microsoft.com/en-us/Catalog/Product/101) 64-разрядную версию
+1. Загружаем и устанавливаем [MS Visual Studio Community 2015](https://imagine.microsoft.com/en-us/Catalog/Product/101) 64-разрядную версию
 
 2. Устанавливаем свободную версию [Qt](https://info.qt.io/download-qt-for-application-development) версии 5.7 или выше (для MS Visual Studio Community 2015x64)
 
