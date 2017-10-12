@@ -61,18 +61,9 @@ git clone https://github.com/rusbiometrics/VRPC.git
 ````
 для загрузки с ресурса bitbucket.org потребуется авторизация пользователя
 
-6.2 !Требуется только для сборки SVTSort! Устанавливаем библиотеку [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace)
+6.2 !Требуется только для сборки SVTSort! Собираем библиотеку OpenFace
 
-6.2.1 Загружаем исходный код библиотеки из публичного [репозитория](https://github.com/TadasBaltrusaitis/OpenFace.git). Запускаем оболочку Git Shell и вводим команды:
-````
- cd C:\
- mkdir Programming
- cd Programming
- mkdir 3rdParties
- cd 3rdParties
- mkdir opencv330
- cd opencv330
- git clone https://github.com/opencv.git 
-````
+6.2.1 Открываем в MS Visual Studio Community 2015 проект C:\Programming\SVT\OpenFace\OpenFace.vcxproj. В дереве проекта находим группу Executables, в группе находи цель FeatureExtraction, в контекстном меню выбираем пункт Build 
+
 
 5. Собираем проект SVTest...
