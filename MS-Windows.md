@@ -45,9 +45,11 @@ git clone https://github.com/opencv.git
 
 [[images/msvc_build_opencv.png]]
 
-5.7 Когда библиотека Opencv будет собрана, необходимо её установить, для этого в дереве проекта заходим в группу CMakeTargets, находим цель INSTALL, правой кнопкой мыши вызываем контекстное меню и выбираем пункт Build
+ждём окончания сборки
 
-6. Собираем программы проекта SVT
+5.7 Когда библиотека Opencv будет собрана, необходимо её установить, для этого в дереве проекта заходим в группу CMakeTargets, находим цель INSTALL, правой кнопкой мыши вызываем контекстное меню и выбираем пункт Build. Ждём окончания установки 
+
+6. Собираем программы проекта SVT на примере SVTest
 
 6.1 Загружаем исходный код проекта, для этого запускаем оболочку Git Shell и вводим команды:
 
@@ -61,9 +63,12 @@ git clone https://github.com/rusbiometrics/VRPC.git
 ````
 для загрузки с ресурса bitbucket.org потребуется авторизация пользователя
 
-6.2 !Требуется только для сборки SVTSort! Собираем библиотеку OpenFace
+6.2 Этот шаг требуется только для сборки SVTSort и SVTConfuse.
 
-6.2.1 Открываем в MS Visual Studio Community 2015 проект C:\Programming\SVT\OpenFace\OpenFace.vcxproj. В дереве проекта находим группу Executables, в группе находи цель FeatureExtraction, в контекстном меню выбираем пункт Build 
+6.2.1 Собираем библиотеку OpenFace. Открываем в MS Visual Studio Community 2015 проект C:\Programming\SVT\OpenFace\OpenFace.vcxproj
 
+6.2.2 В дереве проекта находим группу Executables, в группе находи цель FeatureExtraction, в контекстном меню выбираем пункт Build. Ждём окончания сборки 
 
-5. Собираем проект SVTest...
+6.3 Собираем проект SVTest
+
+6.3.1 Запускаем Qt Creator
