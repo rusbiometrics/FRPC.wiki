@@ -15,14 +15,14 @@
 5.1 Загружаем исходный код библиотеки из публичного [репозитория](https://github.com/opencv/opencv.git). Запускаем оболочку Git Shell и вводим команды:
 
 ````
- cd C:\
- mkdir Programming
- cd Programming
- mkdir 3rdParties
- cd 3rdParties
- mkdir opencv330
- cd opencv330
- git clone https://github.com/opencv.git 
+cd C:\
+mkdir Programming
+cd Programming
+mkdir 3rdParties
+cd 3rdParties
+mkdir opencv330
+cd opencv330
+git clone https://github.com/opencv.git 
 ````
 
 ждём окончания процесса загрузки
@@ -45,5 +45,40 @@
 
 [[images/msvc_build_opencv.png]]
 
+ждём окончания сборки
 
-5. Собираем проект SVTest...
+5.7 Когда библиотека Opencv будет собрана, необходимо её установить, для этого в дереве проекта заходим в группу CMakeTargets, находим цель INSTALL, правой кнопкой мыши вызываем контекстное меню и выбираем пункт Build. Ждём окончания установки 
+
+6. Собираем программы проекта SVT на примере SVTest
+
+6.1 Загружаем исходный код проекта, для этого запускаем оболочку Git Shell и вводим команды:
+
+````
+cd C:\Programming
+git clone https://pi-null-mezon@bitbucket.org/pi-null-mezon/svt.git SVT
+cd C:\Programming\SVT
+git clone https://github.com/TadasBaltrusaitis/OpenFace.git
+git clone https://github.com/rusbiometrics/FRPC.git
+git clone https://github.com/rusbiometrics/VRPC.git
+````
+для загрузки с ресурса bitbucket.org потребуется авторизация пользователя
+
+6.2 Этот шаг требуется только для сборки SVTSort и SVTConfuse.
+
+6.2.1 Собираем библиотеку OpenFace. Открываем в MS Visual Studio Community 2015 проект C:\Programming\SVT\OpenFace\OpenFace.vcxproj
+
+6.2.2 В дереве проекта находим группу Executables, в группе находи цель FeatureExtraction, в контекстном меню выбираем пункт Build. Ждём окончания сборки 
+
+6.3 Собираем проект SVTest
+
+6.3.1 Запускаем Qt Creator, открываем проект nullimplfrpc11.pro (входит в состав проекта FRPC), вызываем последовательно команды qmake и build. Ждём окончания процесса сборки
+
+6.3.2 Открываем проект SVTest.pro, вызываем последовательно команды qmake и build. Ждём окончания процесса сборки, запускаем проект на исполнение при помощи нажатия на кнопку "Run" как показано на рисунке
+
+[[images/qt_svtest.png]]
+
+6.3.3 Делаем тестовый прогон программы SVTest на тестовой выборке (пример тестовой выборки есть в репозитории SVT в субдиректории Resources/Testdata_face), получаем что-то похожее на это
+
+[[images/win_svtest.png]]
+
+7. Процесс сборки закончен
