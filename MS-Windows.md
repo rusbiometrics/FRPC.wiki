@@ -10,7 +10,21 @@
 
 4. Устанавливаем библиотеку [Opencv 3.3.0](https://github.com/opencv/opencv/releases/tag/3.3.0-rc)
 
-4.1
+4.1 Загружаем исходный код библиотеки:
+
+````
+cmd >> cd C:\
+cmd >> mkdir Programming
+cmd >> cd Programming
+cmd >> mkdir 3rdParties
+cmd >> cd 3rdParties
+cmd >> mkdir opencv330
+cmd >> cd opencv330
+cmd >> git clone https://github.com/opencv.git 
+````
+Ждём окончания процесса загрузки
+
+4.2
 
 
 
