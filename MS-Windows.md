@@ -15,14 +15,14 @@
 5.1 Загружаем исходный код библиотеки из публичного [репозитория](https://github.com/opencv/opencv.git). Запускаем оболочку Git Shell и вводим команды:
 
 ````
- cd C:\
- mkdir Programming
- cd Programming
- mkdir 3rdParties
- cd 3rdParties
- mkdir opencv330
- cd opencv330
- git clone https://github.com/opencv.git 
+cd C:\
+mkdir Programming
+cd Programming
+mkdir 3rdParties
+cd 3rdParties
+mkdir opencv330
+cd opencv330
+git clone https://github.com/opencv.git 
 ````
 
 ждём окончания процесса загрузки
@@ -45,5 +45,34 @@
 
 [[images/msvc_build_opencv.png]]
 
+5.7 Когда библиотека Opencv будет собрана, необходимо её установить, для этого в дереве проекта заходим в группу CMakeTargets, находим цель INSTALL, правой кнопкой мыши вызываем контекстное меню и выбираем пункт Build
+
+6. Собираем программы проекта SVT
+
+6.1 Загружаем исходный код проекта, для этого запускаем оболочку Git Shell и вводим команды:
+
+````
+cd C:\Programming
+git clone https://pi-null-mezon@bitbucket.org/pi-null-mezon/svt.git SVT
+cd C:\Programming\SVT
+git clone https://github.com/TadasBaltrusaitis/OpenFace.git
+git clone https://github.com/rusbiometrics/FRPC.git
+git clone https://github.com/rusbiometrics/VRPC.git
+````
+для загрузки с ресурса bitbucket.org потребуется авторизация пользователя
+
+6.2 !Требуется только для сборки SVTSort! Устанавливаем библиотеку [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace)
+
+6.2.1 Загружаем исходный код библиотеки из публичного [репозитория](https://github.com/TadasBaltrusaitis/OpenFace.git). Запускаем оболочку Git Shell и вводим команды:
+````
+ cd C:\
+ mkdir Programming
+ cd Programming
+ mkdir 3rdParties
+ cd 3rdParties
+ mkdir opencv330
+ cd opencv330
+ git clone https://github.com/opencv.git 
+````
 
 5. Собираем проект SVTest...
