@@ -1,9 +1,17 @@
-1. Загружаем и устанавливаем [MS Visual Studio Community 2015](https://imagine.microsoft.com/en-us/Catalog/Product/101) 64-разрядную версию
+1. Загружаем и устанавливаем 64-х разрядную свободную версию интегрированной среды разработки  [MS Visual Studio Community 2015](https://imagine.microsoft.com/en-us/Catalog/Product/101)
 
-2. Устанавливаем свободную версию [Qt](https://info.qt.io/download-qt-for-application-development) версии 5.7 или выше (для MS Visual Studio Community 2015x64)
+2. Загружаем и устанавливаем свободную утилиту для автоматизации процесса сборки [CMake-gui](https://cmake.org/download/), версии 3.5.1 или выше
 
-3. Устанавливаем свободную утилиту [CMake-gui](https://cmake.org/download/)
+3. Загружаем и устанавливаем свободную версию библиотеки [Qt](https://info.qt.io/download-qt-for-application-development), версии 5.8 или выше
 
-4. Устанавливаем [Opencv 3.3.0](https://github.com/opencv/opencv/releases/tag/3.3.0-rc) 
+3.1 Необходимо установить версию библиотеки для системы сборки MS Visual Studio 2015x64
 
-5. Собираем проект SVTest
+3.2 Так же необходимо разрешить установку интегрированной среды разработки Qt Creator
+
+4. Устанавливаем библиотеку [Opencv 3.3.0](https://github.com/opencv/opencv/releases/tag/3.3.0-rc)
+
+4.1
+
+
+
+5. Собираем проект SVTest...
