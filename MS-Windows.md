@@ -57,7 +57,7 @@ git clone https://github.com/opencv.git
 cd C:\Programming
 git clone https://pi-null-mezon@bitbucket.org/pi-null-mezon/svt.git SVT
 cd C:\Programming\SVT
-git clone https://github.com/TadasBaltrusaitis/OpenFace.git
+git clone https://github.com/pi-null-mezon/OpenFace.git
 git clone https://github.com/rusbiometrics/FRPC.git
 git clone https://github.com/rusbiometrics/VRPC.git
 ````
